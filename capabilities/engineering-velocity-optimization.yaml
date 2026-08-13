@@ -1,0 +1,76 @@
+# engineering-velocity-optimization.yaml
+# See docs/delivery-model.md for what the delivery_model block means and why
+# it's mandatory on every capability. Scoped from the Phase 1b assessment
+# (docs/proposed-capabilities-assessment.md) to the well-backed half of
+# proposed capability 1 only — velocity/throughput/resource-performance.
+# Hiring, firing, and EOS-branded work are intentionally excluded (see that
+# doc for why).
+
+capability:
+  id: "engineering_velocity_optimization"
+  name: "Engineering Team & Velocity Optimization"
+  domain: "executive-technical-advisory"
+  owner: "Filip Szalewicz"
+  version: "1.0"
+  enabled: false
+
+discovery:
+  description: >
+    Diagnoses where an engineering team is actually losing speed (intake,
+    authoring, review, merge, deploy, on-call, context-switching) and
+    delivers the highest-leverage remediation plan, with a measurement
+    system left in place to prove whether the fix is working over time.
+    Adapted from the digital-twin-filip Engineering Acceleration Advisor
+    role and the Operational Intelligence Lab Rate-of-Improvement method.
+  capabilities:
+    - "agent_readiness_audit"
+    - "dev_velocity_bottleneck_analysis"
+    - "code_review_package"
+    - "rate_of_improvement_tracking_setup"
+
+delivery_model:
+  ai_assisted_with:
+    - "digital-twin-filip:engineering-acceleration-advisor role (agent-readiness-audit, code-review-package, dev-velocity-bottleneck-analysis, agent-workflow-design)"
+    - "operational-intelligence-lab:rate-of-improvement skill (trailing slope, trajectory classification, tracker setup)"
+    - "agent-kernel:gap-analysis-template + implementation-plan-template"
+  human_touchpoints:
+    - "live findings-review call with Filip (45-60 min) — findings and the remediation plan are walked through and validated before delivery"
+    - "Filip personally reviews and edits the AI-drafted diagnosis before it is sent; nothing goes out unreviewed"
+  human_guarantee: >
+    This engagement is prepared and drafted with the help of agent-kernel, Filip's
+    own AI operating system — but every deliverable is reviewed, validated, and
+    personally delivered by Filip, live. You are not routed to a bot or a generic
+    contractor; you are put directly in touch with the person whose judgment
+    you're paying for.
+
+engagement:
+  inputs_required:
+    - "read-only, scoped repository/workflow access (revoked at engagement close)"
+    - "current velocity/throughput metrics if already tracked (optional — a baseline is established if not)"
+    - "team roster and context on current AI/agentic tooling in use"
+  outputs:
+    - "agent-readiness score (AGENTS.md/CLAUDE.md/CONTEXT.md coverage, skills shape, test coverage on critical logic, delegation seams)"
+    - "bottleneck diagnosis: where the team is actually slow, and why (gap-analysis-template)"
+    - "prioritized remediation plan — the smallest changes that unlock velocity without losing review quality (implementation-plan-template)"
+    - "a Rate-of-Improvement tracker set up on the team's chosen throughput/velocity metric, so progress is measurable after the engagement ends"
+  turnaround: "5 business days from receipt of inputs"
+  pricing_model: "starting_at"
+  starting_price_usd: 4500
+
+hitl:
+  verified_principal_required: true
+  verification_tier: 2                  # see docs/engagement-safety-policy.md
+  deposit_required: true
+  deposit_pct: 50
+  human_approval_before_access: true    # explicit human sign-off required before any repo/system access is granted
+  payment_methods_accepted: ["ach", "venmo"]  # no checks; Stripe planned downstream
+
+out_of_scope:
+  - "hiring or firing decisions and processes (no documented framework backs this yet — see proposed-capabilities-assessment.md)"
+  - "EOS/Traction-branded implementation (not a certified EOS Implementer; use this capability's operating-system guidance instead)"
+
+decision_rationale_required_in_deliverable:
+  - "justification"
+  - "decision_summary"
+  - "evidence"
+  - "assumptions"

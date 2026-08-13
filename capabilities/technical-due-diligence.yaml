@@ -1,0 +1,67 @@
+# technical-due-diligence.yaml
+# See docs/delivery-model.md for what the delivery_model block means and why
+# it's mandatory on every capability.
+
+capability:
+  id: "technical_due_diligence"
+  name: "Technical Due Diligence"
+  domain: "executive-technical-advisory"
+  owner: "Filip Szalewicz"
+  version: "1.0"
+  enabled: false
+
+discovery:
+  description: >
+    Evidence-based assessment of a target company's product, team, architecture,
+    and delivery capability for an investment or acquisition decision. Includes
+    direct interviews with the target's team and a live verbal readout to the
+    buyer or investor — Filip personally stands behind the findings.
+  capabilities:
+    - "technical_due_diligence"
+    - "team_and_delivery_assessment"
+    - "investment_risk_evaluation"
+
+delivery_model:
+  ai_assisted_with:
+    - "agent-kernel:business-data-analysis skill"
+    - "agent-kernel:ai-use-case-scoring skill"
+    - "agent-kernel:second-order-effects skill (downstream risk mapping)"
+    - "agent-kernel:solution-review-package (review-summary, gap-analysis, implementation-plan, evaluation-plan)"
+  human_touchpoints:
+    - "interviews with the target company's engineering and product leads"
+    - "live verbal readout to the buyer/investor or deal team"
+  human_guarantee: >
+    This engagement is prepared and drafted with the help of agent-kernel, Filip's
+    own AI operating system — but every deliverable is reviewed, validated, and
+    personally delivered by Filip, live. You are not routed to a bot or a generic
+    contractor; you are put directly in touch with the person whose judgment
+    you're paying for.
+
+engagement:
+  inputs_required:
+    - "repository and system access (read-only, scoped, revoked at engagement close)"
+    - "access to the target's engineering and product leads for interviews"
+    - "deal context and specific investment questions to be answered"
+  outputs:
+    - "full solution-review-package: review-summary, gap-analysis, implementation-plan, evaluation-plan"
+    - "live verbal readout to the buyer/investor or deal team"
+  turnaround: "5-10 business days depending on scope"
+  pricing_model: "starting_at"
+  starting_price_usd: 12000
+
+hitl:
+  verified_principal_required: true
+  verification_tier: 3                  # see docs/engagement-safety-policy.md
+  executive_sponsor_tracking_required: true  # sponsor departure is a stop condition — see docs/engagement-safety-policy.md Section 5
+  deposit_required: true
+  deposit_pct: 50
+  human_approval_before_access: true
+  confidentiality_terms_required: true  # NDA required before any target-company access
+  payment_methods_accepted: ["ach", "venmo"]  # no checks; Stripe planned downstream
+
+decision_rationale_required_in_deliverable:
+  - "justification"
+  - "decision_summary"
+  - "evidence"
+  - "alternatives_considered"
+  - "assumptions"

@@ -1,0 +1,64 @@
+# ai-architecture-review.yaml
+# See docs/delivery-model.md for what the delivery_model block means and why
+# it's mandatory on every capability.
+
+capability:
+  id: "ai_architecture_review"
+  name: "AI / Agentic Architecture Review"
+  domain: "executive-technical-advisory"
+  owner: "Filip Szalewicz"
+  version: "1.0"
+  enabled: false
+
+discovery:
+  description: >
+    Independent review of a production or in-progress AI, agentic, or platform
+    architecture. Identifies the highest-priority delivery and design risks and
+    returns a prioritized remediation plan Filip personally reviews and stands
+    behind — not an unreviewed AI-generated report.
+  capabilities:
+    - "ai_architecture_review"
+    - "agentic_system_review"
+    - "delivery_risk_assessment"
+
+delivery_model:
+  ai_assisted_with:
+    - "agent-kernel:agentic-system-review skill (first-pass structured critique)"
+    - "agent-kernel:architecture-review prompt"
+    - "agent-kernel:gap-analysis-template (first-pass risk register)"
+  human_touchpoints:
+    - "live findings-review call with Filip (45-60 min) — findings are walked through, questioned, and validated before delivery"
+    - "Filip personally reviews and edits the AI-drafted analysis before it is sent; nothing goes out unreviewed"
+  human_guarantee: >
+    This engagement is prepared and drafted with the help of agent-kernel, Filip's
+    own AI operating system — but every deliverable is reviewed, validated, and
+    personally delivered by Filip, live. You are not routed to a bot or a generic
+    contractor; you are put directly in touch with the person whose judgment
+    you're paying for.
+
+engagement:
+  inputs_required:
+    - "architecture diagrams and/or repository access (read-only, scoped, revoked at engagement close)"
+    - "business objectives and constraints"
+    - "point of contact for the findings-review call"
+  outputs:
+    - "written risk assessment (review-summary-template)"
+    - "prioritized remediation plan (implementation-plan-template)"
+    - "recording or notes from the findings-review call"
+  turnaround: "3 business days from receipt of inputs"
+  pricing_model: "starting_at"
+  starting_price_usd: 3500
+
+hitl:
+  verified_principal_required: true
+  verification_tier: 2                  # see docs/engagement-safety-policy.md
+  deposit_required: true
+  deposit_pct: 50
+  human_approval_before_access: true    # explicit human sign-off required before any repo/system access is granted
+  payment_methods_accepted: ["ach", "venmo"]  # no checks; Stripe planned downstream
+
+decision_rationale_required_in_deliverable:
+  - "justification"
+  - "decision_summary"
+  - "evidence"
+  - "alternatives_considered"

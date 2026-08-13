@@ -1,0 +1,63 @@
+# agentic-engineering-workshop.yaml
+# See docs/delivery-model.md for what the delivery_model block means and why
+# it's mandatory on every capability.
+
+capability:
+  id: "agentic_engineering_workshop"
+  name: "Agentic Engineering Workshop"
+  domain: "executive-technical-advisory"
+  owner: "Filip Szalewicz"
+  version: "1.0"
+  enabled: false
+
+discovery:
+  description: >
+    A live training and working session that establishes an agentic operating
+    model, workflows, and an implementation backlog for a team adopting AI-native
+    engineering practices. The workshop itself is the core deliverable — it is
+    facilitated in person or over video by Filip, not pre-recorded content.
+  capabilities:
+    - "agentic_operating_model_design"
+    - "team_training"
+    - "workflow_and_backlog_design"
+
+delivery_model:
+  ai_assisted_with:
+    - "agent-kernel:agent-factory-design skill (pre-session content customization)"
+    - "agent-kernel:workflow-design prompt"
+    - "agent-kernel:implementation-plan-template (post-session backlog write-up)"
+  human_touchpoints:
+    - "half-day or full-day live workshop, facilitated by Filip in person or video"
+    - "facilitated working session with the team (not a lecture-only format)"
+  human_guarantee: >
+    This engagement is prepared and drafted with the help of agent-kernel, Filip's
+    own AI operating system — but every deliverable is reviewed, validated, and
+    personally delivered by Filip, live. You are not routed to a bot or a generic
+    contractor; you are put directly in touch with the person whose judgment
+    you're paying for.
+
+engagement:
+  inputs_required:
+    - "team roster and current tooling/workflow context (business-intake-questionnaire)"
+    - "workshop goals and desired outcomes"
+    - "scheduled half-day or full-day block with the team"
+  outputs:
+    - "live workshop session (half or full day)"
+    - "documented agentic operating model and workflows"
+    - "implementation backlog with named owners"
+  turnaround: "scheduled, typically 2-3 weeks out from booking"
+  pricing_model: "starting_at"
+  starting_price_usd: 8500
+
+hitl:
+  verified_principal_required: true
+  verification_tier: 2                  # see docs/engagement-safety-policy.md
+  deposit_required: true
+  deposit_pct: 50
+  human_approval_before_access: false
+  payment_methods_accepted: ["ach", "venmo"]  # no checks; Stripe planned downstream
+
+decision_rationale_required_in_deliverable:
+  - "justification"
+  - "decision_summary"
+  - "evidence"

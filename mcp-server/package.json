@@ -1,0 +1,17 @@
+{
+  "name": "agent-ready-cto-mcp",
+  "version": "0.1.0",
+  "description": "MCP server exposing Filip Szalewicz's agent-ready-cto capability catalog and intake process as tools/resources for MCP-compatible clients (Claude Desktop, Claude Code, Cursor, etc).",
+  "type": "module",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "start:http": "MCP_TRANSPORT=http node server.js"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.11.0",
+    "express": "^4.19.2"
+  },
+  "license": "UNLICENSED",
+  "private": true
+}

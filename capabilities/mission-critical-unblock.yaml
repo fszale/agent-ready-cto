@@ -1,0 +1,87 @@
+# mission-critical-unblock.yaml
+# See docs/delivery-model.md for what the delivery_model block means generally,
+# and docs/technical-range.md for the evidence this capability is built on.
+#
+# This is the one capability in the catalog where Filip personally performs
+# hands-on technical execution (in code, infrastructure, or the stakeholder
+# room), not just advisory review. That is a deliberate exception scoped to
+# Filip's personal, human-delivered work — it does not change the standing
+# digital-twin-filip guardrail that the AI twin itself will not write
+# production code autonomously. See docs/technical-range.md for why these two
+# things don't conflict.
+
+capability:
+  id: "mission_critical_unblock"
+  name: "Mission-Critical Unblock"
+  domain: "executive-technical-advisory"
+  owner: "Filip Szalewicz"
+  version: "1.0"
+  enabled: false
+
+discovery:
+  description: >
+    For a specific, stuck, mission-critical initiative — blocked by a
+    technical problem, an organizational/people blocker, or both — Filip
+    personally goes hands-on to diagnose the root cause and clear the path,
+    fast. Not a diagnosis-and-handoff engagement: the deliverable includes
+    Filip's own direct technical execution and, where the blocker is
+    organizational, direct work with stakeholders to unblock decisions.
+  capabilities:
+    - "crisis_diagnosis_and_containment"
+    - "root_cause_resolution"
+    - "stakeholder_unblocking"
+    - "momentum_restoration"
+
+delivery_model:
+  ai_assisted_with:
+    - "agent-kernel:firefighter skill (contain, map failure-prone components, 5-whys root cause, permanent fix, PPT + second-order impact check, document)"
+    - "agent-kernel:shake-the-box skill (diagnose the type of stuckness, identify 3 visible quick wins across revenue/risk/cost, build credibility, channel into a longer-term plan)"
+    - "agent-kernel:bias-towards-action skill"
+  human_touchpoints:
+    - "Filip personally works hands-on in the client's codebase, infrastructure, or systems as needed — this capability's deliverable includes direct technical execution, not only a written recommendation"
+    - "live containment call within 1 business day of engagement start"
+    - "live stakeholder engagement sessions, when the blocker is organizational or political — Filip works the room directly, not by proxy"
+    - "live post-mortem / handoff readout"
+  human_guarantee: >
+    This engagement is prepared and drafted with the help of agent-kernel, Filip's
+    own AI operating system — but every deliverable is reviewed, validated, and
+    personally delivered by Filip, live. You are not routed to a bot or a generic
+    contractor; you are put directly in touch with the person whose judgment
+    you're paying for. Uniquely for this capability, that includes Filip's own
+    hands-on technical execution, not review of AI-drafted output alone.
+
+engagement:
+  inputs_required:
+    - "description of what's stuck and why — technical, organizational, or both"
+    - "scoped access to relevant systems, repos, or infrastructure (revoked at engagement close)"
+    - "availability of the relevant decision-makers for real-time stakeholder engagement, if the blocker is organizational"
+  outputs:
+    - "containment actions taken within the first business day"
+    - "root cause analysis (5-whys chain)"
+    - "a permanent fix implemented, or a concrete, verified unblock of the stated objective"
+    - "where applicable, 3 visible quick wins (one each in revenue, risk, cost) to restore team momentum"
+    - "post-mortem / handoff document: root cause, fix, prevention, monitoring recommendations"
+  turnaround: "inbound review follows the standard 2-business-day SLA (docs/engagement-safety-policy.md Section 3) — urgency alone does not shorten this; once confirmed as a paying priority engagement, work begins within 1 business day of booking; contained within the first business day of start; resolution timeline scoped per incident, typically 3-10 business days"
+  pricing_model: "starting_at"
+  starting_price_usd: 9500
+  rush_note: "same-week mobilization carries a rush premium, quoted per engagement"
+
+hitl:
+  verified_principal_required: true
+  verification_tier: 3                  # see docs/engagement-safety-policy.md
+  executive_sponsor_tracking_required: true  # sponsor departure is a stop condition — see docs/engagement-safety-policy.md Section 5
+  deposit_required: true
+  deposit_pct: 50
+  human_approval_before_access: true
+  confidentiality_terms_required: true  # stuck/critical situations often involve sensitive internal or personnel context
+  payment_methods_accepted: ["ach", "venmo"]  # no checks; Stripe planned downstream
+
+out_of_scope:
+  - "ongoing production support after handoff (separate retainer conversation)"
+  - "general staff-augmentation or dev-for-hire work not tied to an actual critical blocker"
+
+decision_rationale_required_in_deliverable:
+  - "justification"
+  - "decision_summary"
+  - "evidence"
+  - "assumptions"

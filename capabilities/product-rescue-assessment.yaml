@@ -1,0 +1,63 @@
+# product-rescue-assessment.yaml
+# See docs/delivery-model.md for what the delivery_model block means and why
+# it's mandatory on every capability.
+
+capability:
+  id: "product_rescue_assessment"
+  name: "Product Rescue Assessment"
+  domain: "executive-technical-advisory"
+  owner: "Filip Szalewicz"
+  version: "1.0"
+  enabled: false
+
+discovery:
+  description: >
+    Diagnoses why a product or engineering initiative is failing to deliver and
+    returns a 30-day recovery plan. Requires direct conversations with the
+    engineering lead and team — this cannot be done from documents alone.
+  capabilities:
+    - "delivery_failure_diagnosis"
+    - "engineering_team_assessment"
+    - "recovery_planning"
+
+delivery_model:
+  ai_assisted_with:
+    - "agent-kernel:business-data-analysis skill"
+    - "agent-kernel:bottleneck-identification prompt"
+    - "agent-kernel:gap-analysis-template"
+  human_touchpoints:
+    - "live diagnostic interviews with the engineering lead and key team members (team engagement, not a survey)"
+    - "live readout meeting with leadership to present findings and the recovery plan"
+  human_guarantee: >
+    This engagement is prepared and drafted with the help of agent-kernel, Filip's
+    own AI operating system — but every deliverable is reviewed, validated, and
+    personally delivered by Filip, live. You are not routed to a bot or a generic
+    contractor; you are put directly in touch with the person whose judgment
+    you're paying for.
+
+engagement:
+  inputs_required:
+    - "access to relevant metrics, delivery data, and process documentation"
+    - "scheduling access to the engineering lead and 2-4 team members for interviews"
+    - "point of contact for the leadership readout"
+  outputs:
+    - "diagnosis of root causes (gap-analysis-template)"
+    - "30-day recovery plan with named owners and milestones (implementation-plan-template)"
+    - "live readout meeting with leadership"
+  turnaround: "5-7 business days from completed interviews"
+  pricing_model: "starting_at"
+  starting_price_usd: 6000
+
+hitl:
+  verified_principal_required: true
+  verification_tier: 2                  # see docs/engagement-safety-policy.md
+  deposit_required: true
+  deposit_pct: 50
+  human_approval_before_access: true
+  payment_methods_accepted: ["ach", "venmo"]  # no checks; Stripe planned downstream
+
+decision_rationale_required_in_deliverable:
+  - "justification"
+  - "decision_summary"
+  - "evidence"
+  - "assumptions"

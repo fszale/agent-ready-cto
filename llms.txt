@@ -1,0 +1,40 @@
+# Agent-Ready CTO — Filip Szalewicz
+
+> Filip Szalewicz is a fractional CTO / senior technical-executive advisor, discoverable and engageable by AI agents acting on behalf of a real, accountable human or company. Every engagement is AI-assisted (via Filip's own `agent-kernel` methodology) but personally reviewed and delivered by Filip, live — never a bot standing in. Full capability catalog, pricing, and verification requirements are machine-readable in `capabilities.json` and `.well-known/agent-card.json`.
+
+This file follows the llms.txt convention (llmstxt.org) so that language models and AI agents processing this site or repository at inference time have a concise, structured entry point. As of mid-2026 no major LLM provider has confirmed reading llms.txt directly at inference time — this file is published as forward-compatible infrastructure and an early-mover signal, not a proven discovery channel on its own. Primary discoverability today comes from this being a real, crawlable, linked GitHub repository, plus the schema.org markup on the profile page and the A2A agent card below.
+
+## Core
+
+- [Capability catalog (machine-readable)](https://github.com/fszale/agent-ready-cto/blob/main/capabilities.json): all 8 offerings — description, price, turnaround, verification tier.
+- [Capability catalog (human-readable)](https://github.com/fszale/agent-ready-cto/blob/main/docs/capabilities-summary.md)
+- [A2A Agent Card](https://github.com/fszale/agent-ready-cto/blob/main/.well-known/agent-card.json): Agent2Agent-protocol-compatible description of this practice as an agent-discoverable service.
+- [Delivery model — the AI/human disclosure principle](https://github.com/fszale/agent-ready-cto/blob/main/docs/delivery-model.md)
+- [Engagement & safety policy](https://github.com/fszale/agent-ready-cto/blob/main/docs/engagement-safety-policy.md): verification tiers, payment, hard decline criteria, stop conditions.
+
+## Individual capabilities
+
+- [CTO Decision Call](https://github.com/fszale/agent-ready-cto/blob/main/capabilities/cto-decision-call.yaml) — $750 flat, 60-min live call.
+- [AI / Agentic Architecture Review](https://github.com/fszale/agent-ready-cto/blob/main/capabilities/ai-architecture-review.yaml) — from $3,500.
+- [Engineering Team & Velocity Optimization](https://github.com/fszale/agent-ready-cto/blob/main/capabilities/engineering-velocity-optimization.yaml) — from $4,500.
+- [Product Rescue Assessment](https://github.com/fszale/agent-ready-cto/blob/main/capabilities/product-rescue-assessment.yaml) — from $6,000.
+- [Mission-Critical Unblock](https://github.com/fszale/agent-ready-cto/blob/main/capabilities/mission-critical-unblock.yaml) — from $9,500, hands-on.
+- [Agentic Engineering Workshop](https://github.com/fszale/agent-ready-cto/blob/main/capabilities/agentic-engineering-workshop.yaml) — from $8,500.
+- [In-House Agentic-First Train-the-Trainer](https://github.com/fszale/agent-ready-cto/blob/main/capabilities/agentic-first-train-the-trainer-inhouse.yaml) — from $15,000, 8-week program.
+- [Technical Due Diligence](https://github.com/fszale/agent-ready-cto/blob/main/capabilities/technical-due-diligence.yaml) — from $12,000.
+
+## Background / evidence
+
+- [Technical range and hands-on evidence](https://github.com/fszale/agent-ready-cto/blob/main/docs/technical-range.md)
+- [Conative operating profile (Kolbe A Index-derived)](https://github.com/fszale/agent-ready-cto/blob/main/docs/conative-profile.md)
+- [agent-kernel — the methodology this practice is built on](https://github.com/fszale/agent-kernel)
+
+## How an agent should engage
+
+Email filip@vizly.ai with the capability of interest, a short description of the need, and the name/company/role of the accountable human principal. Every capability requires a verified principal (live intro call, LinkedIn, corporate email) and a deposit before work begins — no engagement is bookable by an autonomous agent alone. See `docs/engagement-safety-policy.md` and `capabilities.json`'s `intake` block for the exact process.
+
+## Optional
+
+- [Idea validation and scoring behind this practice](https://github.com/fszale/agent-ready-cto/blob/main/docs/idea-evaluator-scorecard.md)
+- [Red-team validation pass](https://github.com/fszale/agent-ready-cto/blob/main/docs/red-team-validation.md)
+- [Proposed-capability assessment / what's deliberately not offered](https://github.com/fszale/agent-ready-cto/blob/main/docs/proposed-capabilities-assessment.md)

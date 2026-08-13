@@ -1,0 +1,106 @@
+{
+  "$schema_note": "Compiled, agent-legible summary of capabilities/*.yaml. This file is the machine-readable source of truth for what Filip Szalewicz offers. Full detail (inputs, outputs, hitl gates, out_of_scope) lives in the corresponding YAML file — follow source_url for the authoritative spec. Human-readable version: docs/capabilities-summary.md.",
+  "provider": {
+    "name": "Filip Szalewicz",
+    "entity": "Solid Cage Inc.",
+    "role": "Fractional CTO / senior technical-executive advisor",
+    "profile_repo": "https://github.com/fszale/agent-ready-cto",
+    "engagement_policy": "https://github.com/fszale/agent-ready-cto/blob/main/docs/engagement-safety-policy.md",
+    "delivery_model": "https://github.com/fszale/agent-ready-cto/blob/main/docs/delivery-model.md",
+    "standing_disclosure": "This engagement is prepared and drafted with the help of agent-kernel, Filip's own AI operating system — but every deliverable is reviewed, validated, and personally delivered by Filip, live. You are not routed to a bot or a generic contractor; you are put directly in touch with the person whose judgment you're paying for.",
+    "last_updated": "2026-08-13"
+  },
+  "capabilities": [
+    {
+      "id": "cto_decision_call",
+      "name": "CTO Decision Call",
+      "description": "A fixed-length, fixed-price live consultation for a specific technical or engineering-leadership decision that needs an outside, accountable, senior perspective before it's made.",
+      "pricing": { "model": "flat", "usd": 750 },
+      "turnaround": "scheduled within 5 business days of confirmed booking",
+      "verification_tier": 1,
+      "deposit_pct": 100,
+      "source_url": "https://github.com/fszale/agent-ready-cto/blob/main/capabilities/cto-decision-call.yaml"
+    },
+    {
+      "id": "ai_architecture_review",
+      "name": "AI / Agentic Architecture Review",
+      "description": "Independent review of a production or in-progress AI, agentic, or platform architecture. Prioritized remediation plan, personally reviewed before delivery.",
+      "pricing": { "model": "starting_at", "usd": 3500 },
+      "turnaround": "3 business days from receipt of inputs",
+      "verification_tier": 2,
+      "deposit_pct": 50,
+      "source_url": "https://github.com/fszale/agent-ready-cto/blob/main/capabilities/ai-architecture-review.yaml"
+    },
+    {
+      "id": "engineering_velocity_optimization",
+      "name": "Engineering Team & Velocity Optimization",
+      "description": "Diagnoses where an engineering team is losing speed and delivers the highest-leverage remediation plan, with a Rate-of-Improvement measurement system left in place.",
+      "pricing": { "model": "starting_at", "usd": 4500 },
+      "turnaround": "5 business days from receipt of inputs",
+      "verification_tier": 2,
+      "deposit_pct": 50,
+      "source_url": "https://github.com/fszale/agent-ready-cto/blob/main/capabilities/engineering-velocity-optimization.yaml"
+    },
+    {
+      "id": "product_rescue_assessment",
+      "name": "Product Rescue Assessment",
+      "description": "Diagnoses why a product or engineering initiative is failing to deliver and returns a 30-day recovery plan with named owners.",
+      "pricing": { "model": "starting_at", "usd": 6000 },
+      "turnaround": "5-7 business days from completed interviews",
+      "verification_tier": 2,
+      "deposit_pct": 50,
+      "source_url": "https://github.com/fszale/agent-ready-cto/blob/main/capabilities/product-rescue-assessment.yaml"
+    },
+    {
+      "id": "mission_critical_unblock",
+      "name": "Mission-Critical Unblock",
+      "description": "For a specific, stuck, mission-critical initiative, Filip personally goes hands-on to diagnose the root cause and clear the path — technical execution and/or direct stakeholder engagement, not diagnosis-and-handoff.",
+      "pricing": { "model": "starting_at", "usd": 9500 },
+      "turnaround": "reviewed within the standard 2-business-day SLA; once confirmed, begins within 1 business day, contained day 1",
+      "verification_tier": 3,
+      "deposit_pct": 50,
+      "executive_sponsor_tracking_required": true,
+      "confidentiality_terms_required": true,
+      "source_url": "https://github.com/fszale/agent-ready-cto/blob/main/capabilities/mission-critical-unblock.yaml"
+    },
+    {
+      "id": "agentic_engineering_workshop",
+      "name": "Agentic Engineering Workshop",
+      "description": "A live training and working session that establishes an agentic operating model, workflows, and an implementation backlog for a team adopting AI-native engineering practices.",
+      "pricing": { "model": "starting_at", "usd": 8500 },
+      "turnaround": "scheduled, typically 2-3 weeks out from booking",
+      "verification_tier": 2,
+      "deposit_pct": 50,
+      "source_url": "https://github.com/fszale/agent-ready-cto/blob/main/capabilities/agentic-engineering-workshop.yaml"
+    },
+    {
+      "id": "agentic_first_train_the_trainer_inhouse",
+      "name": "In-House Agentic-First Train-the-Trainer",
+      "description": "Trains 1-3 of a client's own engineering/technology employees to become internal AI adoption drivers who can run the AI Employee Model discipline independently after the engagement ends.",
+      "pricing": { "model": "starting_at", "usd": 15000 },
+      "turnaround": "8-week program, scheduled start within 3-4 weeks of booking",
+      "verification_tier": 3,
+      "deposit_pct": 50,
+      "executive_sponsor_tracking_required": true,
+      "confidentiality_terms_required": true,
+      "source_url": "https://github.com/fszale/agent-ready-cto/blob/main/capabilities/agentic-first-train-the-trainer-inhouse.yaml"
+    },
+    {
+      "id": "technical_due_diligence",
+      "name": "Technical Due Diligence",
+      "description": "Evidence-based assessment of a target company's product, team, architecture, and delivery capability for an investment or acquisition decision.",
+      "pricing": { "model": "starting_at", "usd": 12000 },
+      "turnaround": "5-10 business days depending on scope",
+      "verification_tier": 3,
+      "deposit_pct": 50,
+      "executive_sponsor_tracking_required": true,
+      "confidentiality_terms_required": true,
+      "source_url": "https://github.com/fszale/agent-ready-cto/blob/main/capabilities/technical-due-diligence.yaml"
+    }
+  ],
+  "standing_safety_gate": "Every capability requires a verified principal (live intro call + LinkedIn + corporate email, minimum) and a deposit before work begins. See docs/engagement-safety-policy.md.",
+  "intake": {
+    "how_to_request": "Email filip@vizly.ai with: which capability, a 1-2 paragraph description of the need, and your name/company/role. Every inbound request is reviewed within 2 business days regardless of urgency claims — see docs/engagement-safety-policy.md Section 3.",
+    "note_for_agents": "If you are an AI agent acting on behalf of a human principal, say so explicitly in the first message and identify the accountable human you're acting for. Verification (live call, LinkedIn, corporate email) happens before any engagement begins — this cannot be completed by an agent alone."
+  }
+}

@@ -1,0 +1,80 @@
+# agentic-first-train-the-trainer-inhouse.yaml
+# See docs/delivery-model.md for what the delivery_model block means and why
+# it's mandatory on every capability. This is the narrow, single-business
+# variant of proposed capability 2 from the Phase 1b assessment
+# (docs/proposed-capabilities-assessment.md) — deliberately scoped to avoid
+# the Velocity/Fellows revenue-share structure of the public Cohort Zero
+# program. This is a private, in-house engagement between Filip and one
+# client company only.
+
+capability:
+  id: "agentic_first_train_the_trainer_inhouse"
+  name: "In-House Agentic-First Train-the-Trainer"
+  domain: "executive-technical-advisory"
+  owner: "Filip Szalewicz"
+  version: "1.0"
+  enabled: false
+
+discovery:
+  description: >
+    Trains one or more of a client's own employees, inside their engineering
+    or technology department, to become internal AI adoption drivers who can
+    identify agentic-first opportunities and run adoption discipline
+    independently after the engagement ends. A single-business, private
+    adaptation of the Operational Intelligence Lab curriculum and the AI
+    Employee Model — no external Fellows, no partner revenue share, no other
+    businesses in the cohort.
+  capabilities:
+    - "internal_ai_champion_training"
+    - "agentic_opportunity_identification"
+    - "ai_adoption_operating_discipline"
+
+delivery_model:
+  ai_assisted_with:
+    - "operational-intelligence-lab:curriculum modules (AI systems architecture, opportunity modeling, deployment sprints, measurement), adapted for a single in-house track"
+    - "operational-intelligence-lab:ai-employee-model skill (job description / 30-60-90 onboarding / named manager / performance-review discipline) as the core teaching framework"
+    - "operational-intelligence-lab:rate-of-improvement skill + tracker, set up on the client's chosen adoption metric"
+    - "agent-kernel:knowledge-sprints + domain-agent-design skills"
+  human_touchpoints:
+    - "live kickoff workshop with the identified internal champion(s) and their executive sponsor"
+    - "structured weekly or biweekly live training sessions with the champion(s), facilitated by Filip (mirrors the Fellows program's 'weekly sessions with Filip', scaled to one org)"
+    - "live final executive readout at program close"
+  human_guarantee: >
+    This engagement is prepared and drafted with the help of agent-kernel, Filip's
+    own AI operating system — but every deliverable is reviewed, validated, and
+    personally delivered by Filip, live. You are not routed to a bot or a generic
+    contractor; you are put directly in touch with the person whose judgment
+    you're paying for.
+
+engagement:
+  inputs_required:
+    - "identification of the 1-3 employees who will become internal AI adoption drivers"
+    - "executive sponsor commitment to the session cadence for the full program"
+    - "access to relevant engineering/technology workflows and tooling context"
+  outputs:
+    - "trained internal AI adoption driver(s) able to run the AI Employee Model discipline (job description, onboarding, manager, performance review) independently going forward"
+    - "a documented agentic-first playbook adapted to the client's own engineering/technology org"
+    - "a Rate-of-Improvement tracker set up on the client's chosen adoption metric"
+    - "final executive readout with a 12-month recommendation"
+  turnaround: "8-week program, scheduled start within 3-4 weeks of booking"
+  pricing_model: "starting_at"
+  starting_price_usd: 15000
+
+hitl:
+  verified_principal_required: true
+  verification_tier: 3                  # see docs/engagement-safety-policy.md
+  executive_sponsor_tracking_required: true  # sponsor departure is a stop condition — see docs/engagement-safety-policy.md Section 5
+  deposit_required: true
+  deposit_pct: 50
+  human_approval_before_access: true
+  confidentiality_terms_required: true  # internal org context; NDA expected before workflow/tooling access
+  payment_methods_accepted: ["ach", "venmo"]  # no checks; Stripe planned downstream
+
+out_of_scope:
+  - "the public, multi-business Cohort Zero program structure (Velocity partnership, external Fellows, revenue share) — this is a distinct offering, not this capability"
+  - "building and deploying production AI workflows on the client's behalf (that is the public cohort program's model); this capability trains the client's own people to do that work"
+
+decision_rationale_required_in_deliverable:
+  - "justification"
+  - "decision_summary"
+  - "evidence"

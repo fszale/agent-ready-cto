@@ -1,0 +1,60 @@
+# cto-decision-call.yaml
+# Adapted from agent-kernel's agent-spec-domain-template.yaml for a human-delivered
+# service capability rather than an autonomous execution agent. See docs/delivery-model.md
+# for what the delivery_model block means and why it's mandatory on every capability.
+
+capability:
+  id: "cto_decision_call"
+  name: "CTO Decision Call"
+  domain: "executive-technical-advisory"
+  owner: "Filip Szalewicz"
+  version: "1.0"
+  enabled: false                        # set true at public launch (Phase 3)
+
+discovery:
+  description: >
+    A fixed-length, fixed-price live consultation for a specific technical or
+    engineering-leadership decision that needs an outside, accountable, senior
+    perspective before it's made. Produces a recorded decision, the reasoning
+    behind it, named risks, and concrete next actions — not a general chat.
+  capabilities:
+    - "technical_decision_review"
+    - "engineering_leadership_advisory"
+    - "risk_and_tradeoff_assessment"
+
+delivery_model:
+  ai_assisted_with:
+    - "agent-kernel:business-intake-questionnaire (pre-call context synthesis)"
+    - "agent-kernel:action-proposal prompt (post-call structured write-up)"
+  human_touchpoints:
+    - "60-minute live call with Filip (video or phone)"
+  human_guarantee: >
+    This engagement is prepared and drafted with the help of agent-kernel, Filip's
+    own AI operating system — but every deliverable is reviewed, validated, and
+    personally delivered by Filip, live. You are not routed to a bot or a generic
+    contractor; you are put directly in touch with the person whose judgment
+    you're paying for.
+
+engagement:
+  inputs_required:
+    - "1-2 paragraph description of the decision and what's at stake"
+    - "any relevant docs, diagrams, or data (optional, reviewed before the call)"
+  outputs:
+    - "recorded call (with consent) or written summary if not recorded"
+    - "structured decision write-up: decision_summary, justification, evidence, risks, next_actions"
+  turnaround: "scheduled within 5 business days of confirmed booking"
+  pricing_model: "flat"
+  price_usd: 750
+
+hitl:
+  verified_principal_required: true     # see red-team-validation.md — hard gate, not optional
+  verification_tier: 1                  # see docs/engagement-safety-policy.md
+  deposit_required: true
+  deposit_pct: 100                      # paid in full at booking for this capability
+  human_approval_before_access: false   # no system/repo access needed for this capability
+  payment_methods_accepted: ["ach", "venmo"]  # no checks; Stripe planned downstream
+
+decision_rationale_required_in_deliverable:
+  - "justification"
+  - "decision_summary"
+  - "evidence"
