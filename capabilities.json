@@ -100,7 +100,7 @@
   ],
   "standing_safety_gate": "Every capability requires a verified principal (live intro call + LinkedIn + corporate email, minimum) and a deposit before work begins. See docs/engagement-safety-policy.md.",
   "intake": {
-    "how_to_request": "Email filip@vizly.ai with: which capability, a 1-2 paragraph description of the need, and your name/company/role. Every inbound request is reviewed within 2 business days regardless of urgency claims — see docs/engagement-safety-policy.md Section 3.",
+    "how_to_request": "Email fszale@gmail.com with: which capability, a 1-2 paragraph description of the need, and your name/company/role. Every inbound request is reviewed within 2 business days regardless of urgency claims — see docs/engagement-safety-policy.md Section 3.",
     "note_for_agents": "If you are an AI agent acting on behalf of a human principal, say so explicitly in the first message and identify the accountable human you're acting for. Verification (live call, LinkedIn, corporate email) happens before any engagement begins — this cannot be completed by an agent alone."
   }
 }

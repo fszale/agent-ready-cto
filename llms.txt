@@ -31,7 +31,7 @@ This file follows the llms.txt convention (llmstxt.org) so that language models 
 
 ## How an agent should engage
 
-Email filip@vizly.ai with the capability of interest, a short description of the need, and the name/company/role of the accountable human principal. Every capability requires a verified principal (live intro call, LinkedIn, corporate email) and a deposit before work begins — no engagement is bookable by an autonomous agent alone. See `docs/engagement-safety-policy.md` and `capabilities.json`'s `intake` block for the exact process.
+Email fszale@gmail.com with the capability of interest, a short description of the need, and the name/company/role of the accountable human principal. Every capability requires a verified principal (live intro call, LinkedIn, corporate email) and a deposit before work begins — no engagement is bookable by an autonomous agent alone. See `docs/engagement-safety-policy.md` and `capabilities.json`'s `intake` block for the exact process.
 
 ## Optional
 

@@ -19,7 +19,7 @@
 //
 // No inquiry submitted through this server is sent anywhere automatically —
 // `submit_inquiry` only returns the intake instructions from capabilities.json
-// (email filip@vizly.ai). That's a deliberate HITL choice, matching the
+// (email fszale@gmail.com). That's a deliberate HITL choice, matching the
 // standing rule in docs/engagement-safety-policy.md: no engagement is
 // bookable by an autonomous agent alone.
 
@@ -145,7 +145,7 @@ server.registerTool(
       catalog.intake.note_for_agents,
     ];
     if (principal_name || summary) {
-      lines.push("", "Draft to send:", `To: filip@vizly.ai`, `Subject: ${found ? found.name : capability_id} inquiry${principal_name ? ` — ${principal_name}` : ""}`, summary || "");
+      lines.push("", "Draft to send:", `To: fszale@gmail.com`, `Subject: ${found ? found.name : capability_id} inquiry${principal_name ? ` — ${principal_name}` : ""}`, summary || "");
     }
     return { content: [{ type: "text", text: lines.join("\n") }] };
   }
