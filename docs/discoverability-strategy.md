@@ -14,6 +14,20 @@ manual steps only you can do (Section 5), because this session doesn't have
 push credentials or network access from your machine's sandboxed workspace.
 That's the one gap between "built today" and "live today."
 
+## 0. Post-launch fix log
+
+**2026-08-13 — `.well-known/agent-card.json` 404 on GitHub Pages, fixed.**
+GitHub Pages builds with Jekyll by default, and Jekyll silently drops any
+file or folder starting with a dot (`.well-known/`, `.git*`, etc.) unless a
+`.nojekyll` marker file is present at the repo root to disable that
+processing. Added `.nojekyll` (empty file, repo root) — this is the standard
+fix for exactly this class of bug and is why `/.well-known/security.txt` and
+similar well-known-URI files commonly break on Pages sites until someone
+adds it. Verified every other link across `index.html`, `llms.txt`,
+`capabilities.json`, and all 18 `github.com/.../blob/...` references in
+`docs/*` and `capabilities/*.yaml` — all resolve. One more `git push` is
+needed to ship this fix; see Section 5.
+
 ## 1. What's built, layer by layer
 
 | Layer | File | Maturity today |
